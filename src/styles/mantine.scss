@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 90vh;
+}
+
+.flexGrow {
+  flex-grow: 1;
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.pointer {
+  cursor: pointer;
+}
